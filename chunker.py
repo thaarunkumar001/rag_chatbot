@@ -18,5 +18,5 @@ def chunk(pages: List[str], chunk_size: int=200, chunk_overlap: int=30)->List[st
             break
         
         start=end-chunk_overlap
-        print("New chunk creation in process from index: ", start)
+        #print("New chunk creation in process from index: ", start)
     return chunks

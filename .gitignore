@@ -1,0 +1,7 @@
+# Vector Database storage
+**/chroma_db/
+chroma_db/
+
+# Python Cache & Compiled Files
+__pycache__/
+*.pyc
