@@ -124,3 +124,6 @@ Response: Gemini synthesizes a natural language answer grounded in the retrieved
 5. **Response Delivery:** Gemini returns a comprehensive, conversational answer, which is sent back through the Django REST API and rendered instantly in the React chat bubble.
 
 ---
+
+🤖 AI Assistance Disclosure
+Parts of the code structure, configuration blueprints, and documentation for this project were developed with the assistance of AI tools. Please review before use.
