@@ -1,0 +1,12 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+env/
+chroma_db/
+
+# Database
+db.sqlite3
