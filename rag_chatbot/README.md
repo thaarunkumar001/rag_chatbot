@@ -41,7 +41,7 @@ Node.js & npm
 
 1. Clone the Repository
 Bash
-git clone [https://github.com/your-username/your-repo-name.git](https://github.com/your-username/your-repo-name.git)
+git clone https://github.com/thaarunkumar001/rag_chatbot.git
 cd your-repo-name
 2. Backend Setup (Django)
 Navigate to the backend/ directory, create a virtual environment, and install dependencies:
