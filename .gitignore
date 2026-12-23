@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Node / Vite
+node_modules/
+dist/
+dist-ssr/
+*.local
+*.log
+
+# Secrets & local data
+.env
+.env.*
+!.env.example
+chroma_db/
+db.sqlite3
+
+# IDE / OS
+.DS_Store
+.vscode/
+.idea/
+*.sw?
